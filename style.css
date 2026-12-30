@@ -10,7 +10,6 @@ font-weight: 600;
     background: url("photo.jpg");
      height: 100vh;
      background-size: cover;
-     background-position: right center;
 }
 .btn_one i{
 color: white;
@@ -25,7 +24,6 @@ cursor: pointer;
 
 .sidebar_menu{
 position: fixed;
-top: 0;
 left: -310px;
 height: 100vh;
 width: 300px;
@@ -55,9 +53,6 @@ box-shadow: 0 0 8px rgba(255, 255, 255,0.5);
     width: 100%;
     top: 80px;
 }
-.sidebar_menu .menu ul{
-    list-style: none;
-}
 .sidebar_menu .btn_two i{
     color:gray;
 font-size: 22px;
@@ -73,8 +68,7 @@ cursor: pointer;
     margin-top: 14px; 
     padding: 10px 20px;
 }
-.sidebar_menu .menu i,
-.sidebar_menu .menu a{
+.sidebar_menu .menu i,a{
     color: white;
     text-decoration: none;
     font-size: 20px;
@@ -89,15 +83,11 @@ cursor: pointer;
     bottom: 50px;
     left: 25%;
 }
-.sidebar_menu .social_media a{
-    color: white;
-    text-decoration: none;
-    font-size: 20px;
+.sidebar_menu .social_media i{
+     opacity: 0.5;
 }
 .sidebar_menu .social_media i{
-    opacity: 0.5;
     padding-right: 5px;
-    transition: all 0.3s linear;
 }
 #check{
     display: none;
