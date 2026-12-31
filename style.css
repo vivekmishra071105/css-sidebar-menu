@@ -116,3 +116,30 @@ cursor: pointer;
 #check:checked ~ .sidebar_menu .btn_two i{
     opacity: 1;
 }
+/* Mobile view */
+@media (max-width: 768px){
+    .main_box{
+        min-height: 100vh;
+        min-height: 100dvh;
+        background-position: right center;
+        background-repeat: no-repeat;
+    }
+    .sidebar_menu{
+        width: 250px;
+        left: -260px;
+        height: 100vh;
+        height: 100dvh;
+        overflow-y: auto;
+    }
+    .sidebar_menu .btn_two i{
+        left: 215px;
+    }
+    .sidebar_menu .logo a{
+        left: 60px;
+    }
+    .sidebar_menu .social_media{
+        top: 540px;
+        bottom: auto;
+        padding-bottom: 20px;
+    }
+}
